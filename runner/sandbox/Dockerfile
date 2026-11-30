@@ -9,7 +9,7 @@
 #   docker pull eclipse-temurin:25-jdk-noble
 #   docker buildx imagetools inspect eclipse-temurin:25-jdk-noble
 # and copy the "Digest:" line (the digest of the manifest list, not of one platform).
-FROM eclipse-temurin:25-jdk-noble@sha256:80f67fb3d6f76e2d817d98a4cc2a9cf05f054d4e6adc5e2144bde671d722e63f
+FROM eclipse-temurin:25-jdk-noble@sha256:4ddc1a8bdaf283421df5487411aff10b797ccf1e06a339041005114c8f489b5c
 
 # Two unprivileged uids, used by the launcher through setpriv (see launcher.sh):
 #   10002 runs the student's program, 10003 runs the compiler and owns /build.
